@@ -1,0 +1,49 @@
+body{
+    background-color: rgb(252, 122, 122);
+   
+} 
+.whole{
+    width: 25rem;
+    height: 75vh;
+    background-color: rgb(255, 254, 254);
+    border-radius: 7%;
+    margin: auto;
+    
+} 
+ h1{
+    text-align: center;
+    margin-top: 3rem;
+}
+.name{
+    margin-left: 3.5rem;
+    margin-top: 1.3rem;
+    display: flex;
+    flex-direction: column;
+    font-weight: bold;
+}
+#nameval,
+#emailval,
+#passval,
+#cpassval{
+    width: 80%;
+    height: 1.5rem;
+}
+#submit{
+    margin: 1rem 0 0 10.5rem;
+    height: 5vh;
+    background-color: blue;
+    color: white;
+    border-radius: 0.4rem;
+
+}
+.error {
+    color: red;
+    font-size: 14px;
+    margin-top: 5px;
+}
+.name.error input {
+    border: 2px solid red;
+}
+.name.success input {
+    border: 2px solid green;
+}
